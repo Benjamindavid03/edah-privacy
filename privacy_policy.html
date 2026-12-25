@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Edah (עֵדָה) - Christian Bible, Prayer Wall & Spiritual Fellowship App.">
+  <title>Privacy Policy | Edah (עֵדָה) - Christian Bible & Fellowship</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #C5A059;
+      --primary-dark: #9A7732;
+      --primary-light: #F7E7CE;
+      --secondary: #1E293B;
+      --accent: #D97706;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #64748B;
+      --success: #10B981;
+      --danger: #EF4444;
+      --radius: 12px;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      padding: 0;
+      margin: 0;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #2A364F 100%);
+      color: #FFFFFF;
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+      position: relative;
+      border-bottom: 4px solid var(--primary);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(197, 160, 89, 0.2);
+      border: 1px solid rgba(197, 160, 89, 0.5);
+      color: #F7E7CE;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.5rem;
+      color: #FFFFFF;
+    }
+
+    .hero h1 span.gold {
+      color: var(--primary);
+    }
+
+    .hero p.subtitle {
+      font-size: 1.15rem;
+      color: #94A3B8;
+      max-width: 650px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .meta-tags {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+
+    .meta-tag {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 5rem;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 2.5rem;
+    }
+
+    /* Sidebar Navigation */
+    aside.toc-sidebar {
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    aside.toc-sidebar h3 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    aside.toc-sidebar ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    aside.toc-sidebar a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s ease, transform 0.15s ease;
+      display: block;
+    }
+
+    aside.toc-sidebar a:hover {
+      color: var(--primary-dark);
+      transform: translateX(4px);
+    }
+
+    /* Main Content */
+    main.policy-content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    section {
+      margin-bottom: 3rem;
+      scroll-margin-top: 2rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--primary-light);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin: 1.5rem 0 0.5rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: #334155;
+    }
+
+    ul, ol {
+      margin: 0.75rem 0 1.25rem 1.5rem;
+      color: #334155;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    strong {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+
+    /* Callout & Card styles */
+    .callout {
+      background: #F8FAFC;
+      border-left: 4px solid var(--primary);
+      padding: 1.25rem;
+      border-radius: 6px;
+      margin: 1.5rem 0;
+      box-shadow: inset 0 1px 2px rgba(0,0,0,0.02);
+    }
+
+    .callout.info {
+      background: #EFF6FF;
+      border-left-color: #3B82F6;
+    }
+
+    .callout.success {
+      background: #ECFDF5;
+      border-left-color: var(--success);
+    }
+
+    .callout.danger {
+      background: #FEF2F2;
+      border-left-color: var(--danger);
+    }
+
+    .callout h4 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+      color: var(--secondary);
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Table styling */
+    .data-table-wrapper {
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: #F1F5F9;
+      color: var(--secondary);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      color: #334155;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover {
+      background-color: #F8FAFC;
+    }
+
+    .badge-collected {
+      background: #DBEAFE;
+      color: #1E40AF;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+    }
+
+    .badge-none {
+      background: #DCFCE7;
+      color: #166534;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+    }
+
+    /* Step cards */
+    .step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      background: var(--primary);
+      color: #FFFFFF;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    footer.site-footer {
+      background: #0F172A;
+      color: #94A3B8;
+      text-align: center;
+      padding: 3rem 1.5rem;
+      border-top: 1px solid #1E293B;
+      font-size: 0.9rem;
+    }
+
+    footer.site-footer p {
+      color: #94A3B8;
+      margin-bottom: 0.5rem;
+    }
+
+    footer.site-footer a {
+      color: var(--primary-light);
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      aside.toc-sidebar {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      main.policy-content {
+        padding: 1.5rem;
+      }
+    }
+
+    @media print {
+      header.hero {
+        background: none;
+        color: #000;
+        border-bottom: 2px solid #000;
+        padding: 1rem 0;
+      }
+      .hero h1, .hero p.subtitle {
+        color: #000;
+      }
+      aside.toc-sidebar {
+        display: none;
+      }
+      .container {
+        display: block;
+        padding: 0;
+      }
+      main.policy-content {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+      footer.site-footer {
+        background: none;
+        color: #000;
+        border-top: 1px solid #000;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="hero-badge">Official Legal Documentation</div>
+    <h1>Privacy Policy for <span class="gold">Edah (עֵדָה)</span></h1>
+    <p class="subtitle">Christian Bible, Daily Devotional Scripture Feed, Prayer Wall & Spiritual Fellowship</p>
+    <div class="meta-tags">
+      <div class="meta-tag">
+        <strong>Effective Date:</strong> October 27, 2026
+      </div>
+      <div class="meta-tag">
+        <strong>Last Updated:</strong> October 27, 2026
+      </div>
+      <div class="meta-tag">
+        <strong>Package ID:</strong> <code>com.christian.bibleapp.bible_app</code>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- TABLE OF CONTENTS SIDEBAR -->
+    <aside class="toc-sidebar">
+      <h3>Quick Navigation</h3>
+      <ul>
+        <li><a href="#introduction">1. Introduction & Scope</a></li>
+        <li><a href="#data-collected">2. Information We Collect</a></li>
+        <li><a href="#data-not-collected">3. Information We DO NOT Collect</a></li>
+        <li><a href="#how-we-use">4. How We Use Information</a></li>
+        <li><a href="#permissions">5. Device Permissions Explained</a></li>
+        <li><a href="#exact-alarm">6. Exact Alarm Policy Notice</a></li>
+        <li><a href="#third-parties">7. Third-Party Service Providers</a></li>
+        <li><a href="#storage-retention">8. Data Storage & Retention</a></li>
+        <li><a href="#account-deletion">9. Account & Data Deletion</a></li>
+        <li><a href="#security">10. Data Security</a></li>
+        <li><a href="#children">11. Children's Privacy (COPPA)</a></li>
+        <li><a href="#gdpr-ccpa">12. GDPR & CCPA Rights</a></li>
+        <li><a href="#changes">13. Policy Updates</a></li>
+        <li><a href="#contact">14. Contact Developer</a></li>
+      </ul>
+    </aside>
+
+    <!-- MAIN PRIVACY POLICY CONTENT -->
+    <main class="policy-content">
+
+      <!-- SECTION 1 -->
+      <section id="introduction">
+        <h2>1. Introduction & Overview</h2>
+        <p>
+          Welcome to <strong>Edah (עֵדָה)</strong> ("the App", "we", "us", or "our"), operated by <strong>Dr. Benjamin Fredrick David, Founder, Kirubai Technosoft</strong>. 
+          Edah is a Christian mobile application designed to foster personal devotion to God's Word, daily scripture reflection, faithful prayer intercession, and spiritual fellowship among believers worldwide.
+        </p>
+        <p>
+          We deeply respect your privacy and are committed to protecting the personal data you share with us. This Privacy Policy explains our principles regarding the collection, use, disclosure, storage, and deletion of information when you use our mobile application, services, and associated features.
+        </p>
+        <div class="callout success">
+          <h4>Our Core Privacy Commitment</h4>
+          <p>
+            <strong>Edah does NOT sell your data, does NOT contain commercial advertisements, does NOT track your physical location, and does NOT read your device contacts.</strong> Your biblical study notes and prayer life are personal, and our data architecture is designed with minimal collection and strict security.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="data-collected">
+        <h2>2. Information We Collect</h2>
+        <p>
+          Depending on how you interact with Edah (such as whether you sign in via Google Sign-In or browse as a Guest Gatherer), we may collect the following categories of data:
+        </p>
+
+        <h3>A. Account Information (Authenticated Believers)</h3>
+        <ul>
+          <li><strong>Display Name:</strong> Sourced from your Google profile (or chosen pseudonym) to identify you in the Edah spiritual profile, fellowship discussions, and the community prayer wall.</li>
+          <li><strong>Email Address:</strong> Sourced from your Google account during authentication to secure your account and manage your session.</li>
+          <li><strong>Profile Avatar URL:</strong> Sourced from your Google account to render your avatar in the app profile and fellowship chat.</li>
+          <li><strong>Unique User Identifier (Firebase UID):</strong> A unique alphanumeric ID generated by Firebase Authentication to tie your Faith Points (FP), badges, prayer requests, and reading streak to your account.</li>
+        </ul>
+
+        <h3>B. User-Generated Content & Devotional Data</h3>
+        <ul>
+          <li><strong>Prayer Requests & Prayer Points:</strong> Prayer requests submitted to the community wall, including whether you chose to publish them under your profile name or anonymously.</li>
+          <li><strong>Intercessory Prayers:</strong> Counts of prayers offered for other believers ("Amen" / "I Prayed" clicks) to award spiritual encouragement points.</li>
+          <li><strong>Fellowship Chat Messages:</strong> Text messages exchanged directly between connected believers within the Fellowship feature.</li>
+          <li><strong>Study Notes & Bookmarks:</strong> Personal verse notes, highlights, bookmarks, and font preferences stored locally on your device (and synchronized to your personal Firebase partition).</li>
+          <li><strong>Gamification Progress:</strong> Faith Points (FP), Spiritual Tiers (e.g., Pillar of Faith, Kingdom Shepherd), unlockable badges (Word Seeker, Golden Lampstand, Living Epistles), and daily scripture devotion streaks.</li>
+        </ul>
+
+        <h3>C. Device & Technical Information</h3>
+        <ul>
+          <li><strong>Device Timezone & Clock:</strong> Queried locally from your device operating system solely to calculate and schedule your 4 daily scripture reminder notifications (Morning Devotion, Midday Manna, Sunset Psalm, Night Compline) at your exact local time.</li>
+          <li><strong>Device Instance / Push Notification Token:</strong> Generated locally to deliver scheduled notifications directly to your device tray.</li>
+          <li><strong>Crash Logs & Diagnostics:</strong> Standard Flutter runtime error logs and performance statistics used strictly for identifying and fixing technical bugs and stability issues.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="data-not-collected">
+        <h2>3. Information We DO NOT Collect</h2>
+        <p>
+          To maintain absolute clarity under Google Play's Data Safety guidelines, Edah confirms that it <strong>never</strong> collects, monitors, or accesses any of the following:
+        </p>
+        <div class="data-table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Status</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Precise or Approximate Location</strong></td>
+                <td><span class="badge-none">Never Collected</span></td>
+                <td>We do not access GPS, Wi-Fi location, or cell-tower triangulation.</td>
+              </tr>
+              <tr>
+                <td><strong>Device Contacts & Address Book</strong></td>
+                <td><span class="badge-none">Never Collected</span></td>
+                <td>We do not request <code>READ_CONTACTS</code> or scan your device contact list.</td>
+              </tr>
+              <tr>
+                <td><strong>Financial & Payment Information</strong></td>
+                <td><span class="badge-none">Never Collected</span></td>
+                <td>All voluntary ministry contributions are handled externally via Google Pay in your secure browser. The app handles zero card numbers or bank info.</td>
+              </tr>
+              <tr>
+                <td><strong>Camera & Microphone</strong></td>
+                <td><span class="badge-none">Never Collected</span></td>
+                <td>No audio or video recording. Scripture audio uses local Text-to-Speech (TTS) speech synthesis.</td>
+              </tr>
+              <tr>
+                <td><strong>Web Browsing History</strong></td>
+                <td><span class="badge-none">Never Collected</span></td>
+                <td>We do not monitor your web browsing, browser tabs, or external app activity.</td>
+              </tr>
+              <tr>
+                <td><strong>Advertising Identifier (AD_ID)</strong></td>
+                <td><span class="badge-none">Never Collected</span></td>
+                <td>We contain zero advertising SDKs and do not track you across other applications.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="how-we-use">
+        <h2>4. How We Use Information</h2>
+        <p>We process collected data exclusively for the following transparent purposes:</p>
+        <ul>
+          <li><strong>App Functionality & Core Operations:</strong> Authenticating your session, loading scripture text, displaying Bible cross-references, providing audio TTS narration, and syncing your devotional progress.</li>
+          <li><strong>Christian Community & Fellowship:</strong> Enabling believer-to-believer fellowship messaging, friend requests, and collective prayer on the prayer wall.</li>
+          <li><strong>Devotional Gamification & Streaks:</strong> Computing your daily scripture devotion streak, awarding milestone achievement badges, and updating the spiritual profile leaderboard.</li>
+          <li><strong>Scheduled Devotional Reminders:</strong> Triggering your 4 user-customized daily alarms to encourage consistent scripture meditation throughout your day.</li>
+          <li><strong>Account Management & Security:</strong> Verifying user identity, preventing abuse or spam on the prayer wall, and executing user-requested account deletion.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section id="permissions">
+        <h2>5. Device Permissions Explained</h2>
+        <p>
+          Edah requests only the minimal set of operating system permissions required for its spiritual features:
+        </p>
+        <div class="data-table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Android API</th>
+                <th>Why It Is Needed</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>All versions</td>
+                <td>Allows fetching canonical Bible chapters from online scripture APIs and synchronizing prayer requests and fellowship messages with Firebase.</td>
+              </tr>
+              <tr>
+                <td><code>ACCESS_NETWORK_STATE</code></td>
+                <td>All versions</td>
+                <td>Enables graceful offline mode when no connection is present, allowing you to read cached scripture without interruption.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Android 13+ (API 33+)</td>
+                <td>Allows Edah to show notification banners for your daily scripture reminders and prayer updates.</td>
+              </tr>
+              <tr>
+                <td><code>USE_EXACT_ALARM</code> & <code>SCHEDULE_EXACT_ALARM</code></td>
+                <td>Android 12+ (API 31+)</td>
+                <td>Guarantees that your 4 daily scripture reminders (Morning, Midday, Sunset, Night) trigger at the exact minute you specified, even when the device is idle or the app is closed.</td>
+              </tr>
+              <tr>
+                <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>All versions</td>
+                <td>Restores and reschedules your active scripture reminders automatically after you reboot or restart your phone.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="exact-alarm">
+        <h2>6. Exact Alarm (`USE_EXACT_ALARM`) Policy Disclosure</h2>
+        <div class="callout info">
+          <h4>Google Play Exact Alarm Compliance Notice</h4>
+          <p>
+            Edah utilizes the <code>USE_EXACT_ALARM</code> and <code>SCHEDULE_EXACT_ALARM</code> permissions in accordance with Google Play's <strong>Alarms and Reminders</strong> policy.
+          </p>
+          <p style="margin-top: 0.5rem;">
+            The app's core spiritual habit-building feature allows believers to schedule <strong>4 Daily Scripture Reminders</strong> (Morning Devotion, Midday Manna, Sunset Psalm, Night Compline) at exact user-configured times. Inexact alarms are insufficient because Android OS battery-optimization delays inexact alarms by hours, resulting in morning devotion reminders firing in the afternoon or bedtime reminders firing the following morning, defeating the spiritual purpose of timely scripture meditation. Users have complete control to enable, disable, or adjust all times in the Profile screen.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 7 -->
+      <section id="third-parties">
+        <h2>7. Third-Party Service Providers</h2>
+        <p>
+          We rely on trustworthy, enterprise-grade third-party infrastructure providers to run Edah safely. These providers only process data on our behalf pursuant to strict data processing agreements:
+        </p>
+        <ul>
+          <li>
+            <strong>Google Play Services / Google Sign-In:</strong> Facilitates frictionless, cryptographic authentication. 
+            (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>)
+          </li>
+          <li>
+            <strong>Firebase Authentication & Firebase Realtime Database:</strong> Cloud infrastructure provided by Google LLC for user credential storage, real-time prayer wall synchronization, and fellowship chat routing. Data is stored securely in encrypted databases under strict access rules.
+            (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>)
+          </li>
+          <li>
+            <strong>Bible API (bible-api.com):</strong> Public REST service used to load public domain scripture verses. No personally identifiable user information is ever transmitted to this service.
+          </li>
+        </ul>
+      </section>
+
+      <!-- SECTION 8 -->
+      <section id="storage-retention">
+        <h2>8. Data Storage & Retention</h2>
+        <p>
+          <strong>Local Device Storage:</strong> Your reading history, offline downloaded Bible chapters, active reminder configuration, and local preferences are stored directly on your device via Android SharedPreferences and internal app sandboxed directories.
+        </p>
+        <p>
+          <strong>Cloud Storage:</strong> Your public profile, Faith Points, prayer requests, and fellowship connections are stored in Google Firebase Realtime Database.
+        </p>
+        <p>
+          <strong>Retention Period:</strong> We retain your account data for as long as your account remains active. If you delete your account, your data is permanently removed immediately, as outlined in Section 9.
+        </p>
+      </section>
+
+      <!-- SECTION 9 -->
+      <section id="account-deletion">
+        <h2>9. User Account & Data Deletion Policy</h2>
+        <p>
+          In full compliance with <strong>Google Play's Account Deletion Policy</strong>, Edah provides both an immediate in-app deletion mechanism and an external web-based request option:
+        </p>
+
+        <h3>Option 1: Immediate In-App Deletion (Recommended)</h3>
+        <p>You can permanently delete your account and all associated personal data directly within the app at any time:</p>
+        
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div>
+            <strong>Open the Profile Screen:</strong> Tap the <em>Profile</em> tab on the bottom navigation bar.
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div>
+            <strong>Scroll to Account Management:</strong> Scroll down to the bottom of your Spiritual Profile.
+          </div>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div>
+            <strong>Tap "Delete Account":</strong> Tap the red <em>Delete Account</em> button and confirm the security confirmation prompt.
+          </div>
+        </div>
+
+        <div class="callout danger">
+          <h4>What Happens When You Delete Your Account:</h4>
+          <ul>
+            <li>Your user record is immediately deleted from Firebase Authentication.</li>
+            <li>Your Google Sign-In session is completely terminated.</li>
+            <li>Your local device cache, saved preferences, and auth tokens are wiped permanently.</li>
+            <li>Your profile entry, leaderboard record, and active friend connections are deleted.</li>
+            <li>This action is irreversible.</li>
+          </ul>
+        </div>
+
+        <h3>Option 2: External Deletion Request (Web / Email)</h3>
+        <p>
+          If you have uninstalled the app or cannot access your device, you can request account and data deletion by sending an email from your registered account email to:
+        </p>
+        <p>
+          📧 <strong><a href="mailto:benjamindavid03@gmail.com?subject=Edah%20Account%20Deletion%20Request">benjamindavid03@gmail.com</a></strong> or <strong><a href="mailto:support@christianbiblesocial.org?subject=Edah%20Account%20Deletion%20Request">support@christianbiblesocial.org</a></strong><br>
+          Subject: <code>Edah Account Deletion Request</code><br>
+          Please include your registered Google email address. We will verify and process your deletion request within <strong>48 hours</strong>, confirming upon completion.
+        </p>
+      </section>
+
+      <!-- SECTION 10 -->
+      <section id="security">
+        <h2>10. Data Security</h2>
+        <p>
+          We implement rigorous technical and organizational measures to safeguard your information:
+        </p>
+        <ul>
+          <li><strong>Encryption in Transit:</strong> 100% of network traffic between Edah and Firebase servers is encrypted using modern Transport Layer Security (TLS 1.2 and TLS 1.3) with HTTPS and WSS protocols.</li>
+          <li><strong>Role-Based Database Security Rules:</strong> Our Firebase Realtime Database is locked down with granular rules ensuring that only authenticated users can read or write their own private data, and no user can impersonate another.</li>
+          <li><strong>Sandboxed Device Storage:</strong> Local preferences and cache are saved inside the application's private sandbox directory, inaccessible to other apps installed on the device.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 11 -->
+      <section id="children">
+        <h2>11. Children's Privacy (COPPA Compliance)</h2>
+        <p>
+          Edah is designed for general audiences and spiritual seekers. The app is <strong>not directed to children under 13 years of age</strong> (or under 16 in certain European jurisdictions).
+        </p>
+        <p>
+          We do not knowingly collect personal identifiable information from children under 13. If you are a parent or guardian and believe that your child has provided us with personal information without parental consent, please contact us immediately, and we will take prompt steps to remove such data from our records.
+        </p>
+      </section>
+
+      <!-- SECTION 12 -->
+      <section id="gdpr-ccpa">
+        <h2>12. Your Legal Rights (GDPR & CCPA / CPRA)</h2>
+        
+        <h3>A. European Union (GDPR) Rights</h3>
+        <p>If you reside in the European Economic Area (EEA) or UK, you hold the following statutory rights:</p>
+        <ul>
+          <li><strong>Right of Access:</strong> Request a copy of the personal data we hold about you.</li>
+          <li><strong>Right to Rectification:</strong> Request correction of inaccurate or incomplete personal information.</li>
+          <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> Request total deletion of your personal records.</li>
+          <li><strong>Right to Restrict or Object to Processing:</strong> Object to how your data is processed.</li>
+          <li><strong>Right to Data Portability:</strong> Obtain your data in a structured, machine-readable format.</li>
+        </ul>
+
+        <h3>B. California Consumer Privacy Act (CCPA / CPRA)</h3>
+        <p>Under the CCPA and CPRA, California residents have the right to know what personal information is collected, request deletion, and opt-out of the sale or sharing of personal data.</p>
+        <p>
+          <strong>Notice of Non-Sale:</strong> Edah does <strong>NOT sell</strong> and has never sold personal information to third parties, data brokers, or advertising networks.
+        </p>
+      </section>
+
+      <!-- SECTION 13 -->
+      <section id="changes">
+        <h2>13. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect operational updates, technical improvements, or legal modifications. Any revisions will become effective immediately upon posting the updated policy with a revised "Last Updated" date.
+        </p>
+        <p>
+          We encourage you to periodically review this page. Significant policy changes will be accompanied by an in-app notice or release notes on the Google Play Store.
+        </p>
+      </section>
+
+      <!-- SECTION 14 -->
+      <section id="contact">
+        <h2>14. Contact Developer & Ministry Support</h2>
+        <p>
+          If you have questions, feedback, prayer inquiries, or privacy concerns regarding this policy, please feel free to reach out to our team:
+        </p>
+        <div class="callout">
+          <h4>Edah Developer & Ministry Information</h4>
+          <p><strong>Lead Developer:</strong> Dr. Benjamin Fredrick David, Founder, Kirubai Technosoft</p>
+          <p><strong>Primary Support Email:</strong> <a href="mailto:benjamindavid03@gmail.com">benjamindavid03@gmail.com</a></p>
+          <p><strong>Application:</strong> Edah (עֵדָה) - Christian Bible & Spiritual Fellowship</p>
+          <p><strong>Package ID:</strong> <code>com.christian.bibleapp.bible_app</code></p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Edah (עֵדָה) &amp; Kirubai Technosoft - Dr. Benjamin Fredrick David. All rights reserved.</p>
+    <p>Dedicated to the Glory of God and the Edification of the Body of Christ.</p>
+    <p style="font-size: 0.8rem; margin-top: 0.5rem;">
+      <a href="#introduction">Back to Top</a> &bull; 
+      <a href="mailto:benjamindavid03@gmail.com">Contact Developer</a>
+    </p>
+  </footer>
+
+</body>
+</html>
